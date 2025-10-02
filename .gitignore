@@ -15,9 +15,7 @@ venv/
 node_modules/
 parsers/
 # misc
-.env
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -34,3 +32,7 @@ affera/src/oldworkingnginx.txt
 node_modules
 dist
 new_folder/dist
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
